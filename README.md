@@ -23,6 +23,10 @@ The demo opens as an administrator so the **Users & access** view is visible in 
 
 The live rate page linked in the project brief currently displays an older July 2021 schedule, so the written project requirements are treated as the source of truth for this initial configuration.
 
+## Sold properties and inactive customers
+
+Open **Customers**, edit the customer, and clear **Active account**, then save. The customer account is retained and appears in the Customers list as **Inactive**; it is not deleted. Inactive customers are omitted from the next meter-reading workload, route order, and map. The next billing cycle does not add a new charge for them. An inactive account remains in financial views only while its carried balance is non-zero, so staff can collect an outstanding balance or resolve a credit. Re-enable **Active account** if the service should return to the normal cycle.
+
 ## Next backend step
 
 The app now uses these Parse classes as needed: `Customer`, `ReadingCycle`, and `MeterReading`. Create a new checkpoint from **Read meters → New checkpoint**. A checkpoint rolls forward each customer's previous reading, clears the new cycle's current reading, and stores each submitted reading in `MeterReading`.
